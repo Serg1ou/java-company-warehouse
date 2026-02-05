@@ -8,3 +8,7 @@ It includes:
 - Company-level aggregation and filtering of employees and products
 
 The project emphasizes clean API design, correct use of Java streams, immutability where required, and separation of concerns.
+
+## Notes
+- Originally developed in 2023 for academic purposes
+- Published to GitHub in 2026 after cleanup and review
